@@ -1,8 +1,8 @@
 function ProductCard({ id, name, category, image, price, onClick }) {
     return (
         <div className="w-full sm:w-1/4 border border-gray-700 rounded-t-lg text-center items-center p-6 hover:border-gray-600 overflow-clip">
-            <div className="w-full border-gray-700 border-b">
-                <img className="w-32 h-32 mb-4 object-center" src={image} alt={name} />
+            <div className="w-full border-gray-700 border-b flex justify-center">
+                <img className="w-32 h-32 mb-4" src={image} alt={name} />
             </div>
             <div>
                 <h1 className="text-white mb-2 text-xl font-semibold">{name}</h1>
